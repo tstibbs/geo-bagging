@@ -13,6 +13,7 @@ export default defineConfig({
 	workers: 1,
 	reporter: [['list'], ['html', {open: 'never'}]],
 	timeout: 60000,
+	snapshotPathTemplate: '{snapshotDir}/snapshots/{testFilePath}/{testName}.{arg}{ext}',
 	use: {
 		baseURL: baseURL,
 		trace: 'on-first-retry',
