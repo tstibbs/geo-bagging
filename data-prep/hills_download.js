@@ -1,5 +1,5 @@
 import {ifCmd} from '@tstibbs/cloud-core-utils'
-import {download as downloadFiles} from './downloader.js'
+import {download as downloadFiles} from './download-with-puppeteer.js'
 
 async function download() {
 	return await downloadFiles('hills', {
